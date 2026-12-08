@@ -1,3 +1,7 @@
+/*
+ * Module: Core Multi-Process Engine, POSIX File Locking (fcntl/flock/lockf) & Byte-Range Locking
+ * Author: Sukanto Biswas Shrabon (ID: 232-115-242) - Team Leader
+ */
 #include <sched.h>
 #include "lock_demo.h"
 #include <stdio.h>
