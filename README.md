@@ -6,6 +6,7 @@
 | :--- | :--- | :--- |
 | **Sukanto Biswas Shrabon** | `232-115-242` | **Team Leader & Part 1:** Core multi-process engine (`fork`/`waitpid`), `fcntl`/`flock`/`lockf` locking, CLI validation, and event logger (`Makefile`, `include/lock_demo.h`, `src/main.c`, `src/core_lock.c`, `src/logger.c`) |
 | *Ratul Chakraborty* | 242-115-244 | *Part 2:* High-resolution lock contention analyzer (clock_gettime), min/avg/max statistics, terminal bar charts, and CSV export (src/stats.c, results.csv, events.log) |
+| **Uttsho Debnath** | `242-115-211` | **Part 3:** Readers-Writers (`F_RDLCK`/`F_WRLCK`), two-file deadlock detection & resolution, automated test suite (11 test cases), and documentation (`src/rw_deadlock.c`, `tests/run_tests.sh`, `test_report.txt`, `advanced_demos.txt`, `README.md`) |
 
 ---
 
