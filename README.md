@@ -41,7 +41,6 @@ posix-lock-demo/
 │   └── logger.c            # Timestamped PID event logging
 ├── tests/
 │   └── run_tests.sh        # Automated test runner script
-├── viewer/                 # Optional read-only log/CSV viewer
 ├── Makefile                # Build automation script
 ├── test_report.txt         # Documented test execution output
 ├── advanced_demos.txt      # Output logs for advanced locking benchmarks
