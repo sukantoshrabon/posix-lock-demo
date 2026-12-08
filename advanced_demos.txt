@@ -1,0 +1,61 @@
+
+======================================================
+ POSIX File Locking & Race Condition Demonstrator
+ Current Config: 5 Processes x 1000 Ops/Process
+======================================================
+ 1. Configure Processes & Operations
+ 2. Run Unlocked Mode (Lost Updates Demo)
+ 3. Run Locked Mode: fcntl() Whole-File + Contention Chart
+ 4. Compare Mechanisms: fcntl() vs flock() vs lockf()
+ 5. Benchmark: Whole-File vs Byte-Range Locking
+ 6. Readers-Writers Demo (Starvation vs Fair Fix)
+ 7. Two-File Deadlock Demo (Detection vs Lock Ordering)
+ 0. Exit
+Select option [0..7]: 
+=== Locking Mechanism Comparison (5 procs x 1000 ops, 5 runs each) ===
+Mechanism        | Correct?   | MinWait    | AvgWait    | MaxWait    | Wall(ms)  
+-----------------------------------------------------------------------------
+FCNTL_WHOLE      | YES        |   75.268 ms|   82.513 ms|   86.091 ms|  102.990 ms
+FLOCK            | YES        |   72.169 ms|   83.611 ms|   90.153 ms|  104.843 ms
+LOCKF            | YES        |   85.495 ms|   95.722 ms|  106.434 ms|  120.175 ms
+CSV exported to results.csv
+
+======================================================
+ POSIX File Locking & Race Condition Demonstrator
+ Current Config: 5 Processes x 1000 Ops/Process
+======================================================
+ 1. Configure Processes & Operations
+ 2. Run Unlocked Mode (Lost Updates Demo)
+ 3. Run Locked Mode: fcntl() Whole-File + Contention Chart
+ 4. Compare Mechanisms: fcntl() vs flock() vs lockf()
+ 5. Benchmark: Whole-File vs Byte-Range Locking
+ 6. Readers-Writers Demo (Starvation vs Fair Fix)
+ 7. Two-File Deadlock Demo (Detection vs Lock Ordering)
+ 0. Exit
+Select option [0..7]: 
+=== Whole-File vs Byte-Range (8 Records) Benchmark (5 procs x 1000 ops) ===
+Granularity        | Correct?   | AvgWait    | MaxWait    | Wall(ms)  
+--------------------------------------------------------------------
+FCNTL_WHOLE        | YES        |   92.168 ms|  107.465 ms|  115.173 ms
+FCNTL_BYTERANGE    | YES        |    3.799 ms|    6.096 ms|   11.294 ms
+
+======================================================
+ POSIX File Locking & Race Condition Demonstrator
+ Current Config: 5 Processes x 1000 Ops/Process
+======================================================
+ 1. Configure Processes & Operations
+ 2. Run Unlocked Mode (Lost Updates Demo)
+ 3. Run Locked Mode: fcntl() Whole-File + Contention Chart
+ 4. Compare Mechanisms: fcntl() vs flock() vs lockf()
+ 5. Benchmark: Whole-File vs Byte-Range Locking
+ 6. Readers-Writers Demo (Starvation vs Fair Fix)
+ 7. Two-File Deadlock Demo (Detection vs Lock Ordering)
+ 0. Exit
+Select option [0..7]: 
+=== Readers-Writers Demo (WITHOUT Fix (Writer Starvation)) ===
+[Reader 0 | PID 3006] Acquired F_RDLCK (iter 0)
+[Reader 0 | PID 3006] Acquired F_RDLCK (iter 1)
+[Reader 0 | PID 3006] Acquired F_RDLCK (iter 2)
+[Reader 0 | PID 3133] Acquired F_RDLCK (iter 0)
+[Reader 0 | PID 3133] Acquired F_RDLCK (iter 1)
+[Reader 0 | PID 3133] Acquired F_RDLCK (iter 2)
