@@ -1,3 +1,7 @@
+/*
+ * Module: Lock Contention Telemetry, Min/Avg/Max Statistics & CSV Export
+ * Author: Ratul Chakraborty (ID: 242-115-244)
+ */
 #include "lock_demo.h"
 #include <stdio.h>
 #include <stdlib.h>
