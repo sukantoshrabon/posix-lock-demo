@@ -1,3 +1,7 @@
+/*
+ * Header: Shared Constants, Data Structures & Module Function Prototypes
+ * Author: Sukanto Biswas Shrabon (ID: 232-115-242) - Team Leader
+ */
 #ifndef LOCK_DEMO_H
 #define LOCK_DEMO_H
 
