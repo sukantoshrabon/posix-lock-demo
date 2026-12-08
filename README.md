@@ -5,6 +5,7 @@
 | Member Name | Student ID | Role & Module Contributions |
 | :--- | :--- | :--- |
 | **Sukanto Biswas Shrabon** | `232-115-242` | **Team Leader & Part 1:** Core multi-process engine (`fork`/`waitpid`), `fcntl`/`flock`/`lockf` locking, CLI validation, and event logger (`Makefile`, `include/lock_demo.h`, `src/main.c`, `src/core_lock.c`, `src/logger.c`) |
+| *Ratul Chakraborty* | 242-115-244 | *Part 2:* High-resolution lock contention analyzer (clock_gettime), min/avg/max statistics, terminal bar charts, and CSV export (src/stats.c, results.csv, events.log) |
 
 ---
 
