@@ -1,3 +1,7 @@
+/*
+ * Module: Timestamped Process Event Logger (events.log Recorder)
+ * Author: Sukanto Biswas Shrabon (ID: 232-115-242) - Team Leader
+ */
 #include "lock_demo.h"
 #include <stdio.h>
 #include <stdlib.h>
