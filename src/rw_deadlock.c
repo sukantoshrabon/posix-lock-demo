@@ -1,3 +1,7 @@
+/*
+ * Module: Readers-Writers (F_RDLCK / F_WRLCK) & Two-File Deadlock Resolution
+ * Author: Uttsho Debnath (ID: 242-115-211)
+ */
 #include "lock_demo.h"
 #include <stdio.h>
 #include <stdlib.h>
