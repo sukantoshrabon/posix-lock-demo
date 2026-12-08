@@ -1,6 +1,10 @@
 # POSIX File Locking and Race Condition Demonstrator
 **Course:** CSE 322 – Operating Systems Lab (Batch 61 E + F)  
 **Team Name:** Bayern  
+**Team Members & Individual Contributions**
+| Member Name | Student ID | Role & Module Contributions |
+| :--- | :--- | :--- |
+| **Sukanto Biswas Shrabon** | `232-115-242` | **Team Leader & Part 1:** Core multi-process engine (`fork`/`waitpid`), `fcntl`/`flock`/`lockf` locking, CLI validation, and event logger (`Makefile`, `include/lock_demo.h`, `src/main.c`, `src/core_lock.c`, `src/logger.c`) |
 
 ---
 
